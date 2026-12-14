@@ -1,6 +1,6 @@
 # Hi, I'm Javier Stambuk 👋
 
-### AI Engineer | RAG Systems | Senior Full-Stack Software Engineer
+### AI Engineer | RAG Systems | Full-Stack Software Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/javier-stambuk-yampara-1ab11b117/)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail&logoColor=white)](mailto:javier.stambuk.dev@gmail.com)
