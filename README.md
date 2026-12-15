@@ -6,7 +6,7 @@
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail&logoColor=white)](mailto:javier.stambuk.dev@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-izzydin-black?style=flat&logo=github)](https://github.com/izzydin)
 
-📍 Cochabamba, Bolivia · 🌎 Open to Remote Opportunities (US)
+📍 Cochabamba, Bolivia · 🌎 Open to Remote Opportunities
 
 ---
 
