@@ -46,6 +46,7 @@ Still learning, still building, and trying not to introduce unnecessary abstract
 - Local LLM integration with Ollama
 - Prompt engineering and LLM application design
 - Model Context Protocol (MCP)
+- LangGraph
 
 ### Backend & Software Architecture
 
