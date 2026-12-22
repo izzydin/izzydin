@@ -183,14 +183,29 @@ The goal is straightforward: make behavior predictable, keep components maintain
 
 ## 💼 Professional Experience
 
-### Independent Senior Full-Stack Software Engineer / AI Engineer
-**Kinergy** · 2026 – Present
+### Full-Stack Software Engineer | AI Engineer
 
-- Designing and developing a modular business management platform using React, NestJS, PostgreSQL, and Prisma.
-- Applying Clean Architecture, Hexagonal Architecture, and Domain-Driven Design.
-- Building Kinergy Intelligence, a locally hosted RAG system integrating document ingestion, hybrid retrieval, and grounded LLM generation.
-- Implementing authentication, authorization, automated testing, and application security foundations.
-- Iterating on product workflows through local demos and feedback from business stakeholders.
+**Kinergy** · July 2026 – Present
+
+Designing and developing a modular health and wellness business management platform while building its AI capabilities, including a locally hosted RAG system and a stateful scheduling agent.
+
+**Platform Engineering**
+- Architecting and developing a modular business management platform using React, TypeScript, NestJS, PostgreSQL, and Prisma.
+- Applying Clean Architecture, Hexagonal Architecture, and Domain-Driven Design to maintain clear domain boundaries and separation of concerns.
+- Implementing core business capabilities including client management, appointment scheduling, kinesiology workflows, gym operations, inventory, and sales.
+- Establishing authentication, authorization, tenant isolation, automated testing, and application security foundations.
+
+**AI Engineering & Agentic Systems**
+- Designing and implementing Kinergy Intelligence, a locally hosted RAG system using Ollama, Qwen3 4B, BGE-M3, PostgreSQL, and pgvector.
+- Building document ingestion and indexing workflows, combining semantic and lexical retrieval through hybrid search and Reciprocal Rank Fusion (RRF).
+- Implementing grounded LLM generation with backend-controlled citations, evidence validation, and abstention when retrieved information is insufficient.
+- Developing a stateful appointment scheduling agent using **LangGraph.js**, integrating graph-based orchestration into the NestJS backend.
+- Designing typed agent state and conversation continuity to support multi-turn scheduling workflows while preserving the platform's existing conversation and authorization boundaries.
+- Structuring scheduling operations around application-level services and controlled tools, keeping business rules and data access within the platform's domain architecture.
+
+**Product Development**
+- Iterating on product workflows through local demonstrations and feedback from the business owner and staff.
+- Developing and testing the platform and AI capabilities locally, with production deployment and operational acceptance remaining separate milestones.
 
 ### Software Engineer
 **Encora** · 2017 – 2026
