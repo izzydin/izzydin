@@ -102,7 +102,7 @@ Still learning, still building, and trying not to introduce unnecessary abstract
 
 [![Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat&logo=github)](https://github.com/izzydin/kinergy-platform)
 
-**Technologies:** TypeScript · React · NestJS · PostgreSQL · Prisma · pgvector · Ollama · Qwen3 · BGE-M3 · Nx
+**Technologies:** TypeScript · React · NestJS · PostgreSQL · Prisma · pgvector · Ollama · Qwen3 · BGE-M3 · Nx · LangGraph
 
 Kinergy is a business platform designed around the operational needs of a health and wellness business. It brings together client management, scheduling, services, gym operations, resource management, and sales workflows.
 
